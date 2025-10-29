@@ -1,2 +1,1 @@
-# my-first-repo
-This is my first GitHub repository.
+My name is Nethmal Gunarathne, and I am currently following a degree in Health Information and Communication Technology at Gampaha Wickramarachchi University of Indigenous Medicine. I have a deep passion for technology, especially in areas like backend web development, DevOps, automation, and mobile app development. I am actively learning Java and continuously sharpening my programming and problem-solving skills through practical projects and simulations. I enjoy working with new technologies, experimenting with automation tools like Make.com, n8n and exploring how IT can transform healthcare and other industries.
